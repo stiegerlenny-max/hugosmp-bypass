@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bypass_mod",
+  "version": "${version}",
+  "name": "GIOH Client (Menu Preview)",
+  "description": "GIOH menu preview for Minecraft 1.21.11 Fabric.",
+  "authors": ["Gioh"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "mixins": ["bypass_mod.mixins.json"],
+  "entrypoints": {
+    "client": ["de.bypass.BypassMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
